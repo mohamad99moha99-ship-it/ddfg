@@ -1,0 +1,526 @@
+>DOCTYPE html!<
+>"html lang="ar" dir="rtl<
+>head<
+>/ "meta charset="utf-8<
+>/ "meta name="viewport" content="width=device-width,initial-scale=1 <
+>title/<‫تعليمي‬ ‫موقع‬ - ‫المعلوميات‬ ‫>دروس‬title<
+>-- PWA --!<
+>"link rel="manifest" href="manifest.json <
+>"meta name="theme-color" content="#0b1220 <
+>style<
+/* ‫عام‬ */
+{root:
+;glass-bg: rgba(255,255,255,0.08)--
+;glass-border: rgba(255,255,255,0.14)--
+;accent: #00eaff--
+;accent-2: #ffd700--
+;text-dark: #0b0f14--
+}
+}box-sizing:border-box{*
+{body
+;margin:0
+;font-family: "Tajawal", "Segoe UI", Arial, sans-serif
+;background: linear-gradient(120deg,#071428,#17233a 40%, #0b1220 100%)
+;min-height:100vh
+;color: #fff
+;webkit-font-smoothing:antialiased-
+}
+/* Header */
+{header
+;display:flex
+;align-items:center
+;justify-content:space-between
+;gap:10px
+;padding:14px 20px
+;position:sticky
+;top:0
+;z-index:50
+;background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0))
+;border-bottom: 1px solid rgba(255,255,255,0.03)
+;backdrop-filter: blur(6px)
+}
+brand {display:flex; align-items:center; gap:12px;} .
+{logo.
+;width:44px;height:44px;border-radius:10px
+;background: linear-gradient(135deg,var(--accent), #6f9cff)
+;display:flex;align-items:center;justify-content:center;font-weight:bold;color:#042
+;box-shadow: 0 6px 18px rgba(0,0,0,0.4)
+}{nav a
+;color:var(--accent)
+;margin:0 10px
+;text-decoration:none
+;font-weight:600
+}
+nav a:hover{text-decoration:underline}
+/* Container */
+{container.
+;max-width:1100px
+;margin:26px auto
+;padding:0 18px 80px
+}
+/* Hero */
+{hero.
+;display:flex
+;gap:18px
+;align-items:center
+;margin-bottom:22px
+}
+{hero .left.
+;flex:1
+;background:var(--glass-bg)
+;border:1px solid var(--glass-border)
+;padding:20px;border-radius:12px
+;box-shadow: 0 6px 24px rgba(2,6,23,0.4)
+}
+hero h1{margin:0 0 8px;font-size:26px;color:var(--accent-2)} .
+hero p{margin:0 0 12px;color:#e6f7ffcc}.
+contact-inline{display:flex;gap:12px;flex-wrap:wrap} .
+{contact-inline input.
+;padding:10px;border-radius:8px;border:none;width:220px;background:#fff;color:#000
+}
+/* Cards (lessons, contact, profile) */
+{card.
+;background:var(--glass-bg)
+;border-radius:12px
+;padding:18px
+;margin-bottom:18px
+;border:1px solid var(--glass-border)
+}
+card h3{margin-top:0;color:var(--accent-2)}.
+label{display:block;font-weight:700;margin-top:8px;color:#fff}
+{input[type="text"], input[type="email"], textarea
+width:100%; padding:10px;border-radius:8px;border:none;margin-
+;top:8px;background:#ffffffee;color:#000
+;font-size:14px}
+textarea{resize:vertical}
+/* lessons grid */
+{lessons-grid.
+;display:grid
+;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))
+;gap:16px
+}
+{lesson-card.
+padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.06),
+;rgba(255,255,255,0.02))
+;border: 1px solid rgba(255,255,255,0.06)
+}
+lesson-card h4{margin:0 0 6px;color:var(--accent)}.
+{btn.
+display:inline-block;padding:10px 14px;border-radius:8px;border:none;background:var(--
+;accent)
+;color:#042;font-weight:700;cursor:pointer;margin-top:8px
+}
+btn.secondary{background:transparent;border:1px solid var(--accent);color:var(--accent)} .
+/* small utilities */
+muted{color:#cfeeffaa;font-size:13px}.
+right{float:right}.
+row{display:flex;gap:12px;align-items:center} .
+small{font-size:13px;color:#dbeeff}.
+/* Dashboard table */
+table{width:100%;border-collapse:collapse;color:#fff}
+th,td{padding:10px;border-bottom:1px solid rgba(255,255,255,0.04);text-align:right}
+th{color:var(--accent);font-weight:700}
+/* Footer */
+footer{padding:20px;text-align:center;color:#cfeeffb0;font-size:14px;margin-top:30px}
+/* responsive tweaks */
+{media(max-width:700px)@
+hero{flex-direction:column}.
+nav a{font-size:15px}
+}
+/* Hidden sections */
+page{display:none}.
+page.active{display:block}.
+>style/<
+>head/<
+>body<
+>header<
+>"div class="brand<>div/<‫">د‬div class="logo<
+>div<
+>div/<‫المعلوميات‬ ‫">دروس‬div style="font-weight:800<
+>div/<‫بسيطة‬ ‫تعليمية‬ ‫">منصة‬div class="small<
+>div/<
+>div/<
+>nav<
+>a/<‫">الرئيسية‬a href="#home" onclick="navigate('#home')<
+>a/<‫">الدروس‬a href="#lessons" onclick="navigate('#lessons')<
+>a/<‫التالميذ‬ ‫">لوحة‬a href="#dashboard" onclick="navigate('#dashboard')<
+>a/<‫معنا‬ ‫">تواصل‬a href="#contact" onclick="navigate('#contact')<
+>a/<‫دخول‬ / ‫">تسجيل‬a href="#login" onclick="navigate('#login')<
+>nav/<
+>header/<
+>"div class="container<
+>-- HOME --!<
+>"section id="home" class="page active <
+>"div class="hero card<
+>"div class="left<
+>h1/<‫المعلوميات‬ ‫دروس‬ ‫منصة‬ ‫في‬ ‫بكم‬ ‫>مرحبا‬h1<
+‫وخانة‬ ،‫تمارين‬ ،‫درس‬ 12 :‫المعلوميات‬ ‫دروس‬ ‫لتقديم‬ ‫بسيط‬ ‫">موقع‬p class="muted<
+>p/<.‫محليًا‬ ‫محفوظ‬ ‫شيء‬ ‫كل‬ — ‫التالميذ‬ ‫إلجابات‬
+>"div class="contact-inline" style="margin-top:12px <
+‫في‬ ‫(يظهر‬ ‫الموقع‬ ‫عنوان‬ ‫هنا‬ ‫="اكتب‬input id="siteTitle" type="text" placeholder<
+>/ ")‫األعلى‬
+>button/<‫العنوان‬ ‫()">حفظ‬button class="btn" onclick="saveSiteTitle<
+>div/<
+span< :‫الحالي‬ ‫">العنوان‬div class="muted" style="margin-top:8px<
+>id="showTitle">—</span></div
+>div/<
+>"div style="width:320px<
+>"div class="card" style="padding:12px<
+>h3/<‫سريعة‬ ‫>معلومات‬h3<
+‫من‬ ‫األجوبة‬ ‫وتصدير‬ ‫ومشاهدة‬ ،‫األجوبة‬ ‫حفظ‬ ،‫تلميذ‬ ‫حساب‬ ‫إنشاء‬ ‫">يمكنك‬p class="small<
+>p/<.‫التالميذ‬ ‫لوحة‬
+>"div style="margin-top:8px<
+>button/<‫الدروس‬ ‫">شوف‬button class="btn" onclick="navigate('#lessons')<
+>button/<‫تسجيل‬ / ‫">دخول‬button class="btn secondary" onclick="navigate('#login') <
+>div/<
+>div/<
+>div/<
+>div/<
+>-- Contact short --!<
+>"div class="card<
+>h3/<‫سريع‬ ‫>تواصل‬h3<
+>label/<‫الهاتف‬ ‫>رقم‬label<>/ "78 56 34 12 06 :‫="مثال‬input id="contactPhone" type="text" placeholder <
+>label/<‫>اإليميل‬label<
+>/ "input id="contactEmail" type="email" placeholder="example@gmail.com <
+>"div style="margin-top:8px<
+>button/<‫التواصل‬ ‫()">حفظ‬button class="btn" onclick="saveContact <
+‫صفحة‬ ‫في‬ ‫سيظهر‬ ‫المحفوظ‬ ‫">التواصل‬span class="muted" style="margin-right:10px<
+>span/<‫تواصل‬
+>div/<
+>div/<
+>section/<
+>-- LESSONS --!<
+>"section id="lessons" class="page<
+>"div class="card<
+>h3/<)‫درس‬ 12( ‫الدروس‬ ‫>قائمة‬h3<
+‫لكل‬ "‫"حفظ‬ ‫اضغط‬ .‫جواب‬ ‫وخانة‬ ‫تمارين‬ ،‫شرح‬ ،‫عنوان‬ ‫فيه‬ ‫درس‬ ‫">كل‬p class="small<
+>p/<.‫التلميذ‬ ‫جهاز‬ ‫فـ‬ ‫يخزن‬ ‫باش‬ ‫جواب‬
+>div/<
+>div class="lessons-grid" id="lessonsGrid"></div<
+>section/<
+>-- DASHBOARD --!<
+>"section id="dashboard" class="page<
+>"div class="card<
+>h3/<‫التالميذ‬ ‫>لوحة‬h3<
+‫بسيط‬ ‫(تسجيل‬ ‫المسجلين‬ ‫بالتالميذ‬ ‫خاص‬ .‫وأجوبتهم‬ ‫المسجلين‬ ‫التالميذ‬ ‫">هنا‬p class="small<
+>p/<.)‫محلي‬
+>div/<
+>"div class="card<
+>"div style="display:flex;justify-content:space-between;align-items:center <
+>div<
+>strong/<:‫الحالي‬ ‫التلميذ‬ ‫>حساب‬strong<
+>span/<‫مسجل‬ ‫">غير‬span id="currentUser" class="muted<
+>div/<
+>div<
+>CSV</button ‫األجوبة‬ ‫كل‬ ‫()">تصدير‬button class="btn" onclick="exportCSV<
+>button/<‫()">خروج‬button class="btn secondary" onclick="logout<
+>div/<
+>div/<
+>"div style="margin-top:14px<
+>"table id="answersTable<
+th><//<‫>تاريخ‬th><th/<‫>الجواب‬th><th/<‫>الدرس‬th><th/<‫>التلميذ‬thead><tr><th<
+>tr></thead
+>tbody></tbody<
+>table/<
+>div/<
+>div/<
+>section/<>-- CONTACT --!<
+>"section id="contact" class="page <
+>"div class="card<
+>h3/<‫معنا‬ ‫>تواصل‬h3<
+>p/<.‫فالرئيسية‬ ‫حفظتيهم‬ ‫اللي‬ ‫واإليميل‬ ‫الرقم‬ ‫يظهر‬ ‫">هنا‬p class="small<
+>label/<:‫>الهاتف‬label<
+>/ input id="showPhone" type="text" readonly<
+>label/<:‫>اإليميل‬label<
+>/ input id="showEmail" type="text" readonly<
+>div/<
+>section/<
+>-- LOGIN / REGISTER --!<
+>"section id="login" class="page<
+>"div class="card" style="max-width:520px;margin:auto<
+>h3/<‫التلميذ‬ ‫دخول‬ / ‫>تسجيل‬h3<
+>"div id="authArea<
+>label/<)‫(مطلوب‬ ‫التلميذ‬ ‫>اسم‬label<
+>/ "‫محمد‬ :‫="مثال‬input id="stuName" type="text" placeholder<
+>label/<)‫(اختياري‬ ‫اإللكتروني‬ ‫>البريد‬label<
+>/ "input id="stuEmail" type="email" placeholder="example@gmail.com <
+>label/<)‫محليًا‬ ‫حفظها‬ ‫سيتم‬ ،‫بسيط‬ ‫(الختبار‬ ‫المرور‬ ‫>كلمة‬label<
+>/ "‫مرور‬ ‫كلمة‬ ‫="اختار‬input id="stuPass" type="password" placeholder<
+>"div style="display:flex;gap:12px;margin-top:10px <
+>button/<‫()">تسجيل‬button class="btn" onclick="register<
+>button/<‫()">دخول‬button class="btn secondary" onclick="login<
+>div/<
+>div id="authMsg" class="muted" style="margin-top:10px"></div <
+>div/<
+>div/<
+>section/<
+>div/<
+>footer<
+‫للتثبيت‬ ‫جاهز‬ PWA • ‫عصري‬ ‫تصميم‬ • ‫المعلوميات‬ ‫دروس‬ — ‫محفوظة‬ ‫الحقوق‬ ‫جميع‬ ©
+>footer/<
+>script<
+/* ========== SPA NAV ========== */
+{function navigate(hash)
+;document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'))
+;const target = document.querySelector(hash)
+;if(target) target.classList.add('active')show contact values when visiting contact //
+;)(if(hash === '#contact') fillContactShow
+update dashboard data //
+;)(if(hash === '#dashboard') renderAnswersTable
+save URL hash //
+;location.hash = hash
+}
+on load, set from hash if exists //
+{>=)( ,'window.addEventListener('load
+;if(location.hash) navigate(location.hash)
+;else navigate('#home')
+;)(loadSiteTitle
+;)(loadContact
+;)(renderLessons
+;)(checkAuthState
+;)}
+/* ========= SITE TITLE + CONTACT ========== */
+{)(function saveSiteTitle
+;)(const v = document.getElementById('siteTitle').value.trim
+;localStorage.setItem('site_title', v)
+;)(loadSiteTitle
+}
+{)(function loadSiteTitle
+;'‫المعلوميات‬ ‫'دروس‬ || const v = localStorage.getItem('site_title')
+;'—' || document.getElementById('showTitle').innerText = v
+set header brand text //
+;'‫المعلوميات‬ ‫'دروس‬ || document.querySelector('.brand div > div').innerText = v
+}
+{)(function saveContact
+;)(const p = document.getElementById('contactPhone').value.trim
+;)(const e = document.getElementById('contactEmail').value.trim
+;localStorage.setItem('contact_phone', p)
+;localStorage.setItem('contact_email', e)
+;)'✔ ‫التواصل‬ ‫معلومات‬ ‫حفظ‬ ‫('تم‬alert
+;)(fillContactShow
+}
+{)(function loadContact
+;'' || document.getElementById('contactPhone').value = localStorage.getItem('contact_phone')
+;'' || document.getElementById('contactEmail').value = localStorage.getItem('contact_email')
+;)(fillContactShow
+}
+{)(function fillContactShow
+;'' || document.getElementById('showPhone').value = localStorage.getItem('contact_phone')
+;'' || document.getElementById('showEmail').value = localStorage.getItem('contact_email')
+}/* ========== LESSONS GENERATION & SAVE ========== */
+{)(function renderLessons
+;const grid = document.getElementById('lessonsGrid')
+;'' = grid.innerHTML
+{for(let i=1;i<=12;i++)
+;const card = document.createElement('div')
+;'card.className = 'lesson-card card
+` = card.innerHTML
+>h4/<}i{$ ‫>الدرس‬h4<
+>label/<‫الدرس‬ ‫>عنوان‬label<
+>/ "}i{$ ‫الدرس‬ ‫عنوان‬ ‫="اكتب‬input id="title_${i}" type="text" placeholder <
+>label/<‫الدرس‬ ‫>شرح‬label<
+>textarea/<>"}i{$ ‫الدرس‬ ‫شرح‬ ‫="اكتب‬textarea id="desc_${i}" rows="4" placeholder <
+>label/<‫>التمارين‬label<
+>textarea/<>"‫هنا‬ ‫التمارين‬ ‫="اكتب‬textarea id="task_${i}" rows="3" placeholder<
+>label/<‫التلميذ‬ ‫>جواب‬label<
+>textarea/<>"‫هنا‬ ‫جوابك‬ ‫="اكتب‬textarea id="ans_${i}" rows="3" placeholder <
+>";div style="display:flex;gap:8px;justify-content:flex-start <
+>button/<‫الجواب‬ ‫و‬ ‫الدرس‬ ‫">حفظ‬button class="btn" onclick="saveLessonData(${i}) <
+>button/<‫خانات‬ ‫">مسح‬button class="btn secondary" onclick="clearLesson(${i}) <
+>div/<
+>div class="small muted" id="saved_msg_${i}"></div <
+;`
+;grid.appendChild(card)
+load any existing data //
+;loadLessonData(i)
+}
+}
+{function saveLessonData(i)
+;)(const title = document.getElementById('title_'+i).value.trim
+;)(const desc = document.getElementById('desc_'+i).value.trim
+;)(const task = document.getElementById('task_'+i).value.trim
+;)(const ans = document.getElementById('ans_'+i).value.trim
+Save lesson content and answer locally //
+;localStorage.setItem(`lesson_${i}_title`, title)
+;localStorage.setItem(`lesson_${i}_desc`, desc)
+;localStorage.setItem(`lesson_${i}_task`, task)
+Save answer with timestamp and user info (if logged in) //
+;)(const current = getCurrentUser
+{ = const record
+,'‫'زائر‬ : user: current ? current.name
+,'' : email: current ? (current.email || '')
+,lesson: i
+,answer: ans
+)(time: new Date().toLocaleString
+;}
+store per-lesson answer (overwrite), and push to global answers list //✅
+;localStorage.setItem(`lesson_${i}_answer`, ans)
+push to array //
+;const all = JSON.parse(localStorage.getItem('answers_list')||'[]')
+;all.push(record)
+;localStorage.setItem('answers_list', JSON.stringify(all))
+;'
+.‫الحفظ‬ ‫'تم‬ = document.getElementById('saved_msg_'+i).innerText
+;setTimeout(()=>{ document.getElementById('saved_msg_'+i).innerText = ''; }, 2500)
+}
+{function loadLessonData(i)
+;'' || const t = localStorage.getItem(`lesson_${i}_title`)
+;'' || const d = localStorage.getItem(`lesson_${i}_desc`)
+;'' || const ta= localStorage.getItem(`lesson_${i}_task`)
+;'' || const an= localStorage.getItem(`lesson_${i}_answer`)
+;if(document.getElementById('title_'+i)) document.getElementById('title_'+i).value = t
+;if(document.getElementById('desc_'+i)) document.getElementById('desc_'+i).value = d
+;if(document.getElementById('task_'+i)) document.getElementById('task_'+i).value = ta
+;if(document.getElementById('ans_'+i)) document.getElementById('ans_'+i).value = an
+}
+{function clearLesson(i)
+{ ))'‫الحقول؟‬ ‫('مسح‬confirm(if
+;''=document.getElementById('title_'+i).value
+;''=document.getElementById('desc_'+i).value
+;''=document.getElementById('task_'+i).value
+;''=document.getElementById('ans_'+i).value
+remove saved //
+;localStorage.removeItem(`lesson_${i}_title`)
+;localStorage.removeItem(`lesson_${i}_desc`)
+;localStorage.removeItem(`lesson_${i}_task`)
+;localStorage.removeItem(`lesson_${i}_answer`)
+;)'✔ ‫المسح‬ ‫('تم‬alert
+}
+}
+/* ========== )‫محلي‬ - ‫(بسيط‬ AUTH ========== */
+{)(function register
+;)(const name = document.getElementById('stuName').value.trim
+;)(const email = document.getElementById('stuEmail').value.trim
+;const pass = document.getElementById('stuPass').value
+‫المرور‬ ‫وكلمة‬ ‫='االسم‬document.getElementById('authMsg').innerText {if(!name || !pass)
+} ;return ;'‫مطلوبان‬
+;const users = JSON.parse(localStorage.getItem('users_list')||'[]')
+check duplicate (by name) //
+{if(users.find(u=>u.name===name))
+‫أو‬ ‫آخر‬ ‫اسم‬ ‫جرب‬ .‫قبل‬ ‫من‬ ‫مسجل‬ ‫االسم‬ ‫='هذا‬document.getElementById('authMsg').innerText
+;'.‫الدخول‬ ‫سجل‬
+;return}
+;users.push({name, email, pass})
+;localStorage.setItem('users_list', JSON.stringify(users))
+auto login //
+;localStorage.setItem('current_user', JSON.stringify({name,email}))
+;'✔ ‫والدخول‬ ‫التسجيل‬ ‫='تم‬document.getElementById('authMsg').innerText
+;)(checkAuthState
+;navigate('#dashboard')
+}
+{)(function login
+;)(const name = document.getElementById('stuName').value.trim
+;const pass = document.getElementById('stuPass').value
+‫المرور‬ ‫وكلمة‬ ‫='االسم‬document.getElementById('authMsg').innerText {if(!name || !pass)
+} ;return ;'‫مطلوبان‬
+;const users = JSON.parse(localStorage.getItem('users_list')||'[]')
+;const u = users.find(x=>x.name===name && x.pass===pass)
+‫البيانات‬ ‫من‬ ‫تأكد‬ .‫حساب‬ ‫على‬ ‫أعثر‬ ‫='لم‬document.getElementById('authMsg').innerText {if(!u)
+} ;return ;'.‫تسجل‬ ‫قد‬ ‫أو‬
+;localStorage.setItem('current_user', JSON.stringify({name:u.name,email:u.email}))
+;'✔ ‫الدخول‬ ‫='تم‬document.getElementById('authMsg').innerText
+;)(checkAuthState
+;navigate('#dashboard')
+}
+{)(function logout
+;localStorage.removeItem('current_user')
+;)(checkAuthState
+;)'‫الخروج‬ ‫('تم‬alert
+;navigate('#home')
+}
+{)(function getCurrentUser
+;return JSON.parse(localStorage.getItem('current_user')||'null')
+}
+{)(function checkAuthState
+;)(const cur = getCurrentUser
+document.getElementById('currentUser').innerText = cur ? `${cur.name} ${cur.email ?
+;'‫مسجل‬ ‫'غير‬ : `'('+cur.email+')' : ''}
+entries "‫"زائر‬ if not logged in, still allow browsing; dashboard shows //
+;)(renderAnswersTable
+}
+/* ========== CSV ‫تصدير‬ ‫و‬ ‫األجوبة‬ ‫عرض‬ :DASHBOARD ========== */
+{)(function renderAnswersTable
+;const tbody = document.querySelector('#answersTable tbody')
+;'' = tbody.innerHTML
+;const all = JSON.parse(localStorage.getItem('answers_list')||'[]')
+{if(all.length === 0);'>td></tr/<‫بعد‬ ‫أجوبة‬ ‫توجد‬ ‫">ال‬tbody.innerHTML = '<tr><td colspan="4" class="muted
+;return
+}
+show latest first //
+{>=all.slice().reverse().forEach(r
+;const tr = document.createElement('tr')
+td><td>$/<}r.lesson{$ ‫>الدرس‬tr.innerHTML = `<td>${escapeHtml(r.user)}</td><td
+;`>{escapeHtml(r.answer)}</td><td>${r.time}</td
+;tbody.appendChild(tr)
+;)}
+}
+{)(function exportCSV
+;const all = JSON.parse(localStorage.getItem('answers_list')||'[]')
+} ;return ;)'‫للتصدير‬ ‫بيانات‬ ‫توجد‬ ‫('ال‬alert {if(all.length === 0)
+;const header = ['user','email','lesson','answer','time']
+;const rows = [header.join(',')]
+{>=all.forEach(r
+escape commas and quotes //
+const line = [r.user,r.email,r.lesson, r.answer,
+;)','(r.time].map(v=>`"${String(v).replace(/"/g,'""')}"`).join
+;rows.push(line)
+;)}
+;const csv = rows.join('\n')
+;const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'})
+;const url = URL.createObjectURL(blob)
+;const a = document.createElement('a')
+;a.href = url
+;'a.download = 'answers_export.csv
+;document.body.appendChild(a)
+;)(a.click
+;)(a.remove
+;URL.revokeObjectURL(url)
+}
+/* small helper */
+function escapeHtml(text){ return (text||'').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+/* Service worker registration for PWA */
+{if('serviceWorker' in navigator)
+navigator.serviceWorker.register('sw.js').then(()=>{ console.log('SW
+;registered'); }).catch(e=>{console.warn('SW failed', e); })
+}
+>script/<
+>body/<
+>html/<{
+,"‫المعلوميات‬ ‫"دروس‬ :"name"
+,"‫"دروس‬ :"short_name"
+,"start_url": "/index.html"
+,"display": "standalone"
+,"background_color": "#0b1220"
+,"theme_color": "#0b1220"
+,"lang": "ar"
+[ :"icons"
+{
+,"src": "icon-192.png"
+,"sizes": "192x192"
+"type": "image/png"
+,}
+{
+,"src": "icon-512.png"
+,"sizes": "512x512"
+"type": "image/png"
+}
+]
+}
+;'const CACHE_NAME = 'drus-cache-v1
+[ = const urlsToCache
+,'/'
+,'index.html/'
+'manifest.json/'
+;]
+{>=self.addEventListener('install', evt
+;evt.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(urlsToCache)))
+;)(self.skipWaiting
+;)}
+{>=self.addEventListener('activate', evt
+;evt.waitUntil(self.clients.claim())
+;)}
+{>=self.addEventListener('fetch', evt
+(evt.respondWith
+caches.match(evt.request).then(res=> res || fetch(evt.request))
+;)
+;)}
